@@ -1,0 +1,22 @@
+[package]
+name = "quartz-veil"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+authors = ["Quartz Veil Contributors"]
+description = "Privacy-preserving AI service with DP and toy federated aggregation"
+
+[dependencies]
+actix-web = "4.5"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1.38", features = ["rt-multi-thread", "macros", "sync", "time"] }
+rand = "0.8"
+rand_distr = "0.4"
+thiserror = "1.0"
+sha2 = "0.10"
+hex = "0.4"
+
+[dev-dependencies]
+actix-rt = "2.9"
+serde_json = "1.0"
